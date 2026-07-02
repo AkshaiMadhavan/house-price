@@ -3,7 +3,7 @@ import pickle
 import numpy as np
 
 # Load the model and polynomial transformer
-with open("model (1).pkl", "rb") as file:
+with open("model_pickle", "rb") as file:
     model, poly = pickle.load(file)
 
 st.set_page_config(page_title="Prediction App", page_icon="📊")
